@@ -1,0 +1,329 @@
+@media screen and (max-width: 638px) {
+  .header-main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    /* border: 2px solid red; */
+    max-width: 100%;
+    position: relative;
+    /* overflow: hidden; */
+    padding-top: 5rem;
+  }
+
+  /* .header-main-container::before {
+  } */
+
+  .header-parent-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .trusted-people-container {
+    border: 1px solid grey;
+    padding: 0.7rem;
+    border-radius: 10rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .trusted-people-container img {
+    height: auto;
+    max-width: 4rem;
+  }
+
+  .trusted-people-container span {
+    color: #373737;
+    font-size: 12px;
+  }
+
+  .header-heading-and-description {
+    text-align: center;
+  }
+
+  .header-heading-and-description::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    right: -150px;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.5), transparent 70%);
+    z-index: -5;
+  }
+
+  .header-heading-and-description h1 {
+    font-size: 3rem;
+    font-weight: 500;
+    color: #3b3b3b;
+    /* border: 2px solid red; */
+  }
+
+  .header-heading-and-description span {
+    color: #5044e5;
+  }
+
+  .header-heading-and-description p {
+    font-size: 1rem;
+    color: #475569;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    /* border: 2px solid red; */
+  }
+
+  .header-heading-and-description img {
+    height: auto;
+    max-width: 100%;
+
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .partner-companies-container::before {
+    text-align: center;
+    position: relative;
+  }
+
+  .partner-companies-container p {
+    /* border: 2px solid red; */
+    text-align: center;
+  }
+
+  .partner-companies-sub-container {
+    margin-top: 3rem;
+  }
+
+  .partner-companies-sub-container {
+    content: '';
+    position: absolute;
+    top: 500px;
+    left: -150px;
+    width: 450px;
+    height: 450px;
+    background: radial-gradient(circle, rgba(236, 72, 153, 0.5), transparent 70%);
+    z-index: 0;
+    /* border: 2px solid red; */
+  }
+
+  .partner-companies-container span {
+    color: #475569;
+    font-size: 1.3rem;
+  }
+
+  .company-logo-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+  }
+
+  .company-logo-container img {
+    max-width: 4.5rem;
+    height: auto;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .header-main-container {
+    width: 100%;
+    /* border: 2px solid red; */
+    padding: 1.5rem 0;
+  }
+
+  .header-parent-container {
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* padding-top: 15rem; */
+    padding: 7rem 2rem;
+  }
+
+  .header-heading-and-description::before {
+    content: '';
+    position: absolute;
+    top: 60px;
+    right: 200px;
+    width: 1000px;
+    height: 1000px;
+    background: radial-gradient(circle, rgba(99, 102, 241, 1), transparent 70%);
+    z-index: -5;
+    /* border: 2px solid red; */
+  }
+
+  .trusted-people-container {
+    border: 1px solid gray;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem;
+    border-radius: 5rem;
+  }
+
+  .trusted-people-container img {
+    height: auto;
+    width: 8rem;
+  }
+
+  .header-heading-and-description {
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .header-heading-and-description h1 {
+    font-size: 4rem;
+    font-weight: 400;
+    /* border: 2px solid red; */
+    max-width: 800px;
+    text-align: center;
+    margin: 1rem 0;
+    color: #3b3b3b;
+  }
+
+  .header-heading-and-description span {
+    color: #5044e5;
+  }
+
+  .header-heading-and-description p {
+    max-width: 450px;
+    text-align: center;
+    margin: 1rem 0;
+  }
+
+  .hero-img {
+    height: auto;
+    width: 100%;
+  }
+
+  .partner-companies-container {
+    margin: 3rem 0;
+  }
+
+  .partner-companies-container p {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .company-logo-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4rem;
+  }
+
+  .company-logo-container img {
+    height: auto;
+    width: 6rem;
+    margin: 2rem 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .header-main-container {
+    width: 100%;
+    /* border: 2px solid red; */
+    padding: 1.5rem 0;
+  }
+
+  .header-parent-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 7rem;
+  }
+
+  .header-heading-and-description::before {
+    content: '';
+    position: absolute;
+    top: 60px;
+    right: 200px;
+    width: 1000px;
+    height: 1000px;
+    background: radial-gradient(circle, rgba(99, 102, 241, 1), transparent 70%);
+    z-index: -5;
+    /* border: 2px solid red; */
+  }
+
+  .trusted-people-container {
+    border: 1px solid gray;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem;
+    border-radius: 5rem;
+  }
+
+  .trusted-people-container img {
+    height: auto;
+    width: 8rem;
+  }
+
+  .header-heading-and-description {
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .header-heading-and-description h1 {
+    font-size: 4rem;
+    font-weight: 400;
+    /* border: 2px solid red; */
+    max-width: 800px;
+    text-align: center;
+    margin: 1rem 0;
+    color: #3b3b3b;
+  }
+
+  .header-heading-and-description span {
+    color: #5044e5;
+  }
+
+  .header-heading-and-description p {
+    max-width: 450px;
+    text-align: center;
+    margin: 1rem 0;
+  }
+
+  .hero-img {
+    height: auto;
+    width: 100%;
+  }
+
+  .partner-companies-container {
+    margin: 3rem 0;
+  }
+
+  .partner-companies-container p {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .company-logo-container {
+    display: flex;
+    gap: 4rem;
+  }
+
+  .company-logo-container img {
+    height: auto;
+    width: 6rem;
+    margin: 2rem 0;
+  }
+}
